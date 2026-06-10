@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://ch5gebfr2i583"]
+
+[ext_resource type="Script" uid="uid://dbj5xhp066m36" path="res://interface.gd" id="1_kyn48"]
+[ext_resource type="Script" uid="uid://cr34atbr4tq1i" path="res://button.gd" id="1_rh14k"]
+
+[node name="interface" type="Control" unique_id=441048133]
+layout_mode = 3
+anchors_preset = 0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("1_kyn48")
+metadata/_edit_use_anchors_ = true
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1089908713]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="HBoxContainer" unique_id=163929880]
+layout_mode = 2
+text = "test: test"
+
+[node name="Button" type="Button" parent="HBoxContainer" unique_id=31727336]
+layout_mode = 2
+text = "test"
+script = ExtResource("1_rh14k")
+
+[connection signal="kamilKlik" from="HBoxContainer/Button" to="." method="_on_button_kamil_klik"]
+[connection signal="pressed" from="HBoxContainer/Button" to="HBoxContainer/Button" method="_on_pressed"]

@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dg4wlnf2n61cb"]
+
+[ext_resource type="Script" uid="uid://d02hwj84oc5v8" path="res://mapa_1.gd" id="1_2k3q6"]
+[ext_resource type="PackedScene" uid="uid://ch5gebfr2i583" path="res://interface.tscn" id="2_4hgir"]
+
+[node name="Node2D" type="Node2D" unique_id=529057702]
+script = ExtResource("1_2k3q6")
+
+[node name="interface" parent="." unique_id=441048133 instance=ExtResource("2_4hgir")]
+
+[connection signal="kamil" from="interface" to="." method="_on_interface_kamil"]
